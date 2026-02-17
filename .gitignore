@@ -1,0 +1,11 @@
+# Ignore nested repositories (handled separately)
+assignment/
+Udhari-Kitap/Udhari-Kitap-backend/
+Udhari-Kitap/Udhari-Kitap-frontend/
+
+# Common ignores
+node_modules/
+dist/
+build/
+.env
+*.log
